@@ -1,6 +1,6 @@
 {
   "name": "edamame",
-  "version": "2.3.3",
+  "version": "2.3.4",
   "description": "EDAMAME Security plugin for Hermes - runtime behavioral monitoring",
   "type": "module",
   "engines": {
